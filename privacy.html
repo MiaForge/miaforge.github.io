@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — SafeTube</title>
+    <style>
+      :root {
+        --bg: #0a0d0c;
+        --card: #121715;
+        --border: rgba(255, 255, 255, 0.08);
+        --text: #f3f7f5;
+        --muted: #a4b3ab;
+        --accent: #00c471;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 28px 18px 56px;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 32px 26px;
+        border-radius: 22px;
+        background: var(--card);
+        border: 1px solid var(--border);
+      }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      h1 { margin: 8px 0 4px; font-size: 28px; }
+      h2 { margin: 24px 0 8px; font-size: 18px; color: #fff; }
+      p, li { color: var(--muted); font-size: 14.5px; }
+      ul { padding-left: 20px; }
+      code { color: #8af5c1; font-size: 13px; }
+      .back { font-size: 13.5px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="index.html">&larr; Back to SafeTube</a>
+      <h1>Privacy Policy for SafeTube</h1>
+      <p><strong>Last updated:</strong> December 31, 2026</p>
+      <p>
+        This Privacy Policy applies to <strong>SafeTube</strong>, a GPLv3 YouTube client for Android phones
+        (package ID <code>io.github.miaforge.safetube</code>), maintained by MiaForge. SafeTube is an independent,
+        unofficial fork derived from MeeTube, NewTube, and SmartTube. It is not affiliated with Google, YouTube,
+        Spotify, Discord, or SmartTube's developer.
+      </p>
+
+      <h2>1. Summary</h2>
+      <p>
+        SafeTube has <strong>no backend of its own</strong> and its maintainer collects <strong>no personal data</strong>.
+        There are no analytics, no trackers, no advertising SDKs, and no automatic crash reporting.
+      </p>
+
+      <h2>2. Data the Maintainer Collects</h2>
+      <p>
+        <strong>None.</strong> SafeTube has no developer-controlled server, no account system of its own, and no
+        telemetry frameworks (no Firebase, Crashlytics, Sentry, or ad SDKs).
+      </p>
+
+      <h2>3. YouTube / Google</h2>
+      <ul>
+        <li><strong>Sign-in is optional.</strong> You can use SafeTube completely signed out.</li>
+        <li><strong>Device-code OAuth.</strong> When you sign in, authorization happens directly on Google's page; your password is never shared with the maintainer.</li>
+        <li><strong>Local storage only.</strong> Tokens stay on your device, and Android cloud auto-backup is disabled (<code>allowBackup="false"</code>) with backup rules excluding session files.</li>
+        <li><strong>Direct connections.</strong> Video streams, search, and account data travel directly between your device and YouTube/Google.</li>
+      </ul>
+
+      <h2>4. Optional Third-Party &amp; Community Services</h2>
+      <ul>
+        <li><strong>SponsorBlock</strong> (<code>sponsor.ajay.app</code>) — sponsor-segment timestamps (sends only video ID).</li>
+        <li><strong>DeArrow</strong> (<code>sponsor.ajay.app</code>, <code>dearrow-thumb.ajay.app</code>) — optional cleaner titles and thumbnails.</li>
+        <li><strong>Return YouTube Dislike</strong> (<code>returnyoutubedislikeapi.com</code>) — optional estimated dislike counts (off by default).</li>
+        <li><strong>Lyrics providers</strong> (e.g., <code>lrclib.net</code>) — track lookups when lyrics are requested.</li>
+        <li><strong>AI Troubleshooting / Ask (optional BYO key)</strong> — connects directly to Google Gemini only when you supply your own API key and send a prompt.</li>
+        <li><strong>Spotify &amp; Discord integrations (optional)</strong> — connect directly under those services' own terms only when enabled by you.</li>
+      </ul>
+
+      <h2>5. Update Checks</h2>
+      <p>
+        SafeTube checks <code>github.com/MiaForge/MiaTube-releases</code> for newer releases (<code>meetube.json</code>).
+        No account data or personal identifiers are sent with this HTTPS request.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        Questions? Open an issue at
+        <a href="https://github.com/MiaForge/MiaTube-releases/issues">github.com/MiaForge/MiaTube-releases/issues</a>.
+      </p>
+    </main>
+  </body>
+</html>
